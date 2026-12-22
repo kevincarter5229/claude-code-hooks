@@ -62,3 +62,4 @@ Adopt fail-closed from day one: make the hook script exit non-zero on any unexpe
 Claude Code and Claude are trademarks of Anthropic. Claude Code Hooks is an independent tool for hooking Claude Code lifecycle events and is not affiliated with or endorsed by Anthropic. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:13d097b3c9 -->
+
